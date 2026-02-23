@@ -1,0 +1,277 @@
+/* ============================================
+   ML STYLES - Post-Pregnancy Recovery Tracker
+   ============================================ */
+
+/* ML Ready Badge */
+.ml-ready {
+    color: #10b981;
+    font-weight: 600;
+}
+
+.ml-loading {
+    color: #6b7280;
+    font-style: italic;
+}
+
+/* ML Result Card */
+.ml-result-card {
+    border-left: 4px solid #8b5cf6;
+    background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%);
+}
+
+.ml-prediction {
+    margin-bottom: 1rem;
+}
+
+.ml-confidence {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.ml-label {
+    font-weight: 600;
+    color: #4b5563;
+}
+
+.ml-value {
+    font-weight: 700;
+    font-size: 1.1rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+}
+
+.ml-value.basic {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.ml-value.moderate {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.ml-value.advanced {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.ml-confidence-score {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.ml-message {
+    color: #374151;
+    line-height: 1.6;
+}
+
+/* ML Probabilities */
+.ml-probabilities {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 0.5rem;
+}
+
+.ml-probabilities h4 {
+    margin: 0 0 0.75rem 0;
+    color: #4b5563;
+    font-size: 0.9rem;
+}
+
+.probability-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.prob-label {
+    width: 120px;
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+.prob-track {
+    flex: 1;
+    height: 8px;
+    background: #e5e7eb;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.prob-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+.prob-fill.basic {
+    background: linear-gradient(90deg, #34d399, #10b981);
+}
+
+.prob-fill.moderate {
+    background: linear-gradient(90deg, #fbbf24, #f59e0b);
+}
+
+.prob-fill.advanced {
+    background: linear-gradient(90deg, #f87171, #ef4444);
+}
+
+.prob-value {
+    width: 40px;
+    text-align: right;
+    font-size: 0.75rem;
+    color: #6b7280;
+    font-weight: 600;
+}
+
+/* ML Pattern */
+.ml-pattern {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 0.5rem;
+}
+
+.ml-pattern h4 {
+    margin: 0 0 0.5rem 0;
+    color: #4b5563;
+    font-size: 0.9rem;
+}
+
+.ml-pattern p {
+    margin: 0;
+    color: #374151;
+}
+
+.pattern-description {
+    margin-top: 0.5rem !important;
+    font-size: 0.875rem;
+    color: #6b7280 !important;
+}
+
+/* ML Forecast */
+.ml-forecast {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 0.5rem;
+}
+
+.ml-forecast h4 {
+    margin: 0 0 0.75rem 0;
+    color: #4b5563;
+    font-size: 0.9rem;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+}
+
+.forecast-week {
+    background: white;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.forecast-week-label {
+    font-weight: 600;
+    font-size: 0.75rem;
+    color: #4b5563;
+    margin-bottom: 0.25rem;
+}
+
+.forecast-metrics {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.forecast-metric {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+}
+
+.metric-label {
+    color: #9ca3af;
+}
+
+.metric-value {
+    font-weight: 600;
+    color: #4b5563;
+}
+
+/* ML Info */
+.ml-info {
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+.ml-info-text {
+    margin: 0;
+    color: #9ca3af;
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+/* Responsive adjustments for ML */
+@media (max-width: 640px) {
+    .forecast-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .ml-confidence {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .prob-label {
+        width: 100px;
+    }
+}
+
+/* Animation for ML loading */
+@keyframes mlPulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.ml-loading {
+    animation: mlPulse 2s ease-in-out infinite;
+}
+
+/* PWA Install Button */
+#pwa-install-btn {
+    display: none;
+    background: linear-gradient(135deg, #4fd1c5 0%, #38b2ac 100%);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(79, 209, 197, 0.3);
+}
+
+#pwa-install-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(79, 209, 197, 0.4);
+}
+
+#pwa-install-btn:active {
+    transform: translateY(0);
+}
